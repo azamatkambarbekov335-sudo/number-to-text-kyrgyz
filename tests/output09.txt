@@ -1,0 +1,6 @@
+Error: unknown word 'abc'
+Error: only whole numbers are supported
+Error: negative numbers are not supported
+Error: empty input
+Error: number must be from 0 to 1000000
+Error: '12a' is not a number

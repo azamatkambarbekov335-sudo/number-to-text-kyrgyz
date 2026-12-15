@@ -1,0 +1,4 @@
+Error: 'беш беш' is not a correct Kyrgyz number
+Error: unknown word 'hello'
+Error: 'миң миң' is not a correct Kyrgyz number
+Error: 'жүз эки миллион' is not a correct Kyrgyz number
