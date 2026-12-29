@@ -4,7 +4,7 @@
 Author: Azamat Kambarbekov (AI26005)
 
 - Presentation: [Number-to-Text-Converter.pptx](presentation/Number-to-Text-Converter.pptx)
-- Video: VIDEO_LINK_HERE
+- Video: will be added
 
 ## Overview
 
